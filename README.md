@@ -1,16 +1,16 @@
-## Hi there 👋
+## 👋 Hi, I'm a Software Engineer
 
-<!--
-**noxxx45/noxxx45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Software Development Engineer** specialized in **Software Development, Embedded Systems, and IoT**.  
+I enjoy building reliable software, from low-level firmware to connected and scalable systems.
 
-Here are some ideas to get you started:
+### 🛠️ Tools & Technologies
+- **Languages:** C, C++, Python, SQL
+- **Embedded:** Embedded Linux, RTOS, Microcontrollers (ESP32, STM32, RP2040, RP2350, AT328P...)
+- **IoT:** MQTT, TCP/IP, LoRa, LoRaWAN, Grafana, InfluxDB, TTN...  
+- **Systems & DevOps:** Linux, Git, Docker
+- **Other:** System Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I do
+- Design and develop software for a wide range of applications
+- Build connected devices and IoT solutions
+- Write clean, efficient, and maintainable code
